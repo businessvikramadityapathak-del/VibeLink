@@ -1,0 +1,12 @@
+server
+api
+_api_backup
+render.yaml
+railway.toml
+scripts
+*.js
+!vite.config.ts
+!postcss.config.js
+!tailwind.config.js
+node_modules
+dist
